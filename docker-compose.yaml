@@ -1,0 +1,18 @@
+name: petglow
+services:
+  mysql:
+    image: mysql:8.4
+    container_name: petglow-mysql
+    restart: unless-stopped
+    environment:
+      MYSQL_DATABASE: petglow2026
+      MYSQL_USER: petglow2026
+      MYSQL_PASSWORD: petglow2026
+      MYSQL_ROOT_PASSWORD: petglow2026
+    ports:
+      - "3308:3306"
+    volumes:
+      - petglow_data:/var/lib/mysql
+
+volumes:
+  petglow_data:
