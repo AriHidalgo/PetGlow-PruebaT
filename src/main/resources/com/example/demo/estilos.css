@@ -1,0 +1,181 @@
+/* =========================================================
+   PetGlow — hoja de estilos (RF7)
+   Tema (I1): peluquería canina → verde agua (limpieza, frescura)
+   con acento coral (calidez) sobre fondo crema.
+   ========================================================= */
+
+/* ---------- Paleta ---------- */
+.root {
+    -pg-primario:        #2A9D8F;   /* verde agua */
+    -pg-primario-oscuro: #1F7A6F;
+    -pg-acento:          #E76F51;   /* coral */
+    -pg-acento-oscuro:   #C8553A;
+    -pg-fondo:           #FFF8F0;   /* crema */
+    -pg-superficie:      #FFFFFF;
+    -pg-borde:           #E6DCCF;
+    -pg-texto:           #264653;   /* azul petróleo */
+    -pg-texto-suave:     #6B7F86;
+    -pg-seleccion:       #CDEFEA;
+
+    -fx-font-family: "Segoe UI", "Helvetica", sans-serif;
+    -fx-font-size: 13px;
+    -fx-text-fill: -pg-texto;
+}
+
+.raiz {
+    -fx-background-color: -pg-fondo;
+}
+
+/* ---------- Encabezado ---------- */
+.encabezado {
+    -fx-background-color: -pg-fondo;
+}
+
+.titulo {
+    -fx-font-size: 26px;
+    -fx-font-weight: bold;
+    -fx-text-fill: -pg-primario-oscuro;
+}
+
+.subtitulo {
+    -fx-font-size: 13px;
+    -fx-text-fill: -pg-texto-suave;
+}
+
+.contador {
+    -fx-text-fill: -pg-texto-suave;
+}
+
+/* ---------- Campos de texto, combos ---------- */
+.text-field, .combo-box, .text-area {
+    -fx-background-color: -pg-superficie;
+    -fx-border-color: -pg-borde;
+    -fx-border-radius: 6;
+    -fx-background-radius: 6;
+}
+
+.text-field:focused, .combo-box:focused, .text-area:focused {
+    -fx-border-color: -pg-primario;
+}
+
+.buscador {
+    -fx-padding: 8 12;
+}
+
+/* ---------- Tabla ---------- */
+.tabla {
+    -fx-background-color: -pg-superficie;
+    -fx-border-color: -pg-borde;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+}
+
+.tabla .column-header-background {
+    -fx-background-color: -pg-primario;
+    -fx-background-radius: 8 8 0 0;
+}
+
+.tabla .column-header, .tabla .filler {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+}
+
+.tabla .column-header .label {
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+
+.tabla .table-row-cell:odd {
+    -fx-background-color: #FBF6EF;
+}
+
+.tabla .table-row-cell:selected {
+    -fx-background-color: -pg-seleccion;
+}
+
+.tabla .table-row-cell:selected .text {
+    -fx-fill: -pg-texto;
+}
+
+/* ---------- Botones ---------- */
+.boton, .boton-principal, .boton-peligro {
+    -fx-background-radius: 6;
+    -fx-padding: 8 16;
+    -fx-cursor: hand;
+    -fx-font-weight: bold;
+}
+
+.boton {
+    -fx-background-color: -pg-superficie;
+    -fx-border-color: -pg-primario;
+    -fx-border-radius: 6;
+    -fx-text-fill: -pg-primario-oscuro;
+}
+
+.boton:hover {
+    -fx-background-color: -pg-seleccion;
+}
+
+.boton-principal {
+    -fx-background-color: -pg-primario;
+    -fx-text-fill: white;
+}
+
+.boton-principal:hover {
+    -fx-background-color: -pg-primario-oscuro;
+}
+
+.boton-peligro {
+    -fx-background-color: -pg-acento;
+    -fx-text-fill: white;
+}
+
+.boton-peligro:hover {
+    -fx-background-color: -pg-acento-oscuro;
+}
+
+.button:disabled {
+    -fx-opacity: 0.45;
+}
+
+/* ---------- Mensajes ---------- */
+.mensaje-ok {
+    -fx-text-fill: -pg-primario-oscuro;
+}
+
+.mensaje-error {
+    -fx-text-fill: -pg-acento-oscuro;
+    -fx-font-weight: bold;
+}
+
+/* ---------- Formulario (vista secundaria) ---------- */
+.seccion {
+    -fx-background-color: -pg-superficie;
+    -fx-border-color: -pg-borde;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+    -fx-padding: 14;
+}
+
+.seccion-titulo {
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+    -fx-text-fill: -pg-primario-oscuro;
+}
+
+/* Panel deshabilitado (RF6): se ve atenuado */
+.seccion:disabled, .subpanel:disabled {
+    -fx-opacity: 0.45;
+}
+
+.subpanel {
+    -fx-padding: 4 0 0 0;
+}
+
+.check-box:selected .mark {
+    -fx-background-color: white;
+}
+
+.check-box:selected .box {
+    -fx-background-color: -pg-primario;
+}
