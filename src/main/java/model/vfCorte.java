@@ -4,7 +4,7 @@ import model.enums.Accesorio;
 import model.enums.NivelEnredos;
 import model.enums.TipoCorte;
 
-public class Corte extends OrdenAtencion {
+public class vfCorte extends OrdenAtencion {
 
     private static final double PRECIO_BASE = 24000;
     private static final double EXTRA_ESTILO = 8000;
